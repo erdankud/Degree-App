@@ -1,0 +1,67 @@
+<h2>What kind of interaction should the "Learn" page have?</h2>
+<p class="subtitle">Choose the style that best fits your vision of a PhD professor teaching a student</p>
+
+<div class="cards">
+  <div class="card" data-choice="chat" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#111;padding:16px;font-family:monospace;font-size:12px;color:#888;border-radius:6px;min-height:140px">
+      <div style="margin-bottom:10px">
+        <span style="color:#3b82f6;font-size:10px">PROFESSOR</span>
+        <div style="background:#1a1a1a;border-radius:6px;padding:8px;margin-top:4px;color:#ccc;font-family:sans-serif;font-size:12px">
+          Let's start with recursion. Before I explain it, tell me — have you ever looked something up in a dictionary, only to find the definition uses a word you also don't know?
+        </div>
+      </div>
+      <div style="margin-bottom:10px;text-align:right">
+        <span style="color:#555;font-size:10px">YOU</span>
+        <div style="background:#1e3a5f;border-radius:6px;padding:8px;margin-top:4px;color:#ccc;font-family:sans-serif;font-size:12px">
+          Yes, that happens all the time
+        </div>
+      </div>
+      <div>
+        <span style="color:#3b82f6;font-size:10px">PROFESSOR</span>
+        <div style="background:#1a1a1a;border-radius:6px;padding:8px;margin-top:4px;color:#ccc;font-family:sans-serif;font-size:12px">
+          Exactly. That's recursion — a thing defined in terms of itself…
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — Free Chat</h3>
+      <p>Student can ask anything, interrupt, go deeper. Professor responds in character. Full back-and-forth conversation.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="guided" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#111;padding:16px;border-radius:6px;min-height:140px">
+      <div style="color:#3b82f6;font-size:10px;font-family:monospace;margin-bottom:8px">PROFESSOR · PART 2 OF 5</div>
+      <div style="color:#ccc;font-family:sans-serif;font-size:12px;line-height:1.6;margin-bottom:12px">
+        Now that you understand what a recursive process <em>is</em>, let's look at the subtle difference between a recursive <em>process</em> and a recursive <em>procedure</em>. This trips up almost every student at first…
+      </div>
+      <div style="display:flex;gap:8px">
+        <button style="background:#1a1a1a;border:1px solid #333;color:#888;padding:6px 14px;border-radius:4px;font-size:11px;cursor:pointer">← Back</button>
+        <button style="background:#3b82f6;border:none;color:white;padding:6px 14px;border-radius:4px;font-size:11px;cursor:pointer">Continue →</button>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — Guided Lecture</h3>
+      <p>Professor delivers the lesson in structured steps. Student reads, then moves to the next segment. Linear and focused.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="socratic" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#111;padding:16px;border-radius:6px;min-height:140px">
+      <div style="color:#3b82f6;font-size:10px;font-family:monospace;margin-bottom:8px">PROFESSOR</div>
+      <div style="color:#ccc;font-family:sans-serif;font-size:12px;line-height:1.6;margin-bottom:10px">
+        Here's a function that computes factorial. What do you think happens to memory usage as <em>n</em> grows?
+      </div>
+      <div style="background:#0d1117;border-radius:4px;padding:8px;color:#7ee787;font-size:11px;font-family:monospace;margin-bottom:10px">
+        (define (fact n)<br/>
+        &nbsp;&nbsp;(if (= n 0) 1<br/>
+        &nbsp;&nbsp;&nbsp;&nbsp;(* n (fact (- n 1)))))
+      </div>
+      <input style="width:100%;background:#1a1a1a;border:1px solid #333;color:#ccc;padding:6px 10px;border-radius:4px;font-size:11px;box-sizing:border-box" placeholder="Type your answer..." />
+    </div>
+    <div class="card-body">
+      <h3>C — Socratic Dialogue</h3>
+      <p>Professor poses questions, student answers, professor builds on the response. Active learning — student thinks first, professor guides.</p>
+    </div>
+  </div>
+</div>

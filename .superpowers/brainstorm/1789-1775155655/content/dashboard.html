@@ -1,0 +1,95 @@
+<h2>Course Dashboard</h2>
+<p class="subtitle">The main results screen — courses grouped by category, syllabuses expandable. Click a card to see the expanded syllabus view.</p>
+
+<div class="mockup">
+  <div class="mockup-header">MIT — Computer Science (B.S.) · 47 courses</div>
+  <div class="mockup-body" style="background:#0a0a0a;padding:0;">
+
+    <!-- School header -->
+    <div style="padding:20px 24px;border-bottom:1px solid #1a1a1a;display:flex;justify-content:space-between;align-items:center;">
+      <div>
+        <div style="font-size:18px;font-weight:600;color:#fff;">Massachusetts Institute of Technology</div>
+        <div style="font-size:13px;color:#666;margin-top:3px;">B.S. Computer Science · Curriculum sourced from MIT OpenCourseWare</div>
+      </div>
+      <div style="font-size:12px;color:#3b82f6;cursor:pointer;">↩ New search</div>
+    </div>
+
+    <!-- Why this school -->
+    <div style="padding:12px 24px;background:#0f1a0f;border-bottom:1px solid #1a2a1a;">
+      <span style="font-size:12px;color:#4ade80;">✦ Why MIT: </span>
+      <span style="font-size:12px;color:#6b7280;">Largest publicly available CS curriculum online via OCW. Full syllabuses, reading lists, and problem sets for every course.</span>
+    </div>
+
+    <!-- Category: Core Requirements -->
+    <div style="padding:16px 24px 8px;">
+      <div style="font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#555;margin-bottom:12px;">Core Requirements · 12 courses</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+
+        <div style="background:#111;border:1px solid #1e1e1e;border-radius:8px;padding:14px 16px;cursor:pointer;" onclick="this.style.borderColor='#3b82f6'">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+            <div>
+              <div style="font-size:11px;color:#555;margin-bottom:4px;">6.001</div>
+              <div style="font-size:14px;color:#fff;font-weight:500;">Structure and Interpretation of Computer Programs</div>
+            </div>
+            <div style="font-size:12px;color:#666;margin-left:8px;">▾</div>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:6px;">
+            <span style="font-size:11px;background:#1a1a1a;color:#666;padding:2px 8px;border-radius:4px;">12 weeks</span>
+            <span style="font-size:11px;background:#1a1a1a;color:#666;padding:2px 8px;border-radius:4px;">Scheme / Python</span>
+          </div>
+        </div>
+
+        <div style="background:#111;border:1px solid #3b82f6;border-radius:8px;padding:14px 16px;cursor:pointer;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+            <div>
+              <div style="font-size:11px;color:#555;margin-bottom:4px;">6.042</div>
+              <div style="font-size:14px;color:#fff;font-weight:500;">Mathematics for Computer Science</div>
+            </div>
+            <div style="font-size:12px;color:#3b82f6;margin-left:8px;">▴</div>
+          </div>
+          <div style="margin-top:8px;display:flex;gap:6px;">
+            <span style="font-size:11px;background:#1a1a1a;color:#666;padding:2px 8px;border-radius:4px;">14 weeks</span>
+            <span style="font-size:11px;background:#1a1a1a;color:#666;padding:2px 8px;border-radius:4px;">No prereqs</span>
+          </div>
+          <!-- Expanded syllabus -->
+          <div style="margin-top:12px;padding-top:12px;border-top:1px solid #1e1e1e;">
+            <div style="font-size:11px;color:#3b82f6;margin-bottom:8px;letter-spacing:1px;">SYLLABUS</div>
+            <div style="font-size:12px;color:#888;line-height:1.7;">
+              <b style="color:#aaa;">Objectives:</b> Proofs, discrete math, graph theory, probability for CS.<br>
+              <b style="color:#aaa;">Textbook:</b> Lehman, Leighton &amp; Meyer (free PDF)<br>
+              <b style="color:#aaa;">Week 1–3:</b> Proofs and logic · <b style="color:#aaa;">Week 4–6:</b> Number theory<br>
+              <b style="color:#aaa;">Week 7–10:</b> Graphs &amp; trees · <b style="color:#aaa;">Week 11–14:</b> Probability
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Category: Electives -->
+    <div style="padding:8px 24px 8px;">
+      <div style="font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#555;margin-bottom:12px;">Electives · 18 courses</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <div style="background:#111;border:1px solid #1e1e1e;border-radius:8px;padding:14px 16px;opacity:0.7;">
+          <div style="font-size:11px;color:#555;margin-bottom:4px;">6.034</div>
+          <div style="font-size:14px;color:#fff;font-weight:500;">Artificial Intelligence</div>
+          <div style="margin-top:8px;display:flex;gap:6px;">
+            <span style="font-size:11px;background:#1a1a1a;color:#666;padding:2px 8px;border-radius:4px;">12 weeks</span>
+          </div>
+        </div>
+        <div style="background:#111;border:1px solid #1e1e1e;border-radius:8px;padding:14px 16px;opacity:0.7;">
+          <div style="font-size:11px;color:#555;margin-bottom:4px;">6.830</div>
+          <div style="font-size:14px;color:#fff;font-weight:500;">Database Systems</div>
+          <div style="margin-top:8px;display:flex;gap:6px;">
+            <span style="font-size:11px;background:#1a1a1a;color:#666;padding:2px 8px;border-radius:4px;">14 weeks</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="padding:8px 24px 16px;color:#444;font-size:12px;">+ 27 more courses (Specializations, Labs, Thesis) ▾</div>
+
+  </div>
+</div>
+
+<p class="subtitle" style="margin-top:16px;">The blue card shows an expanded syllabus. All cards are click-to-expand. Does this layout feel right?</p>
